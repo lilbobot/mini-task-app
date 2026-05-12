@@ -5,7 +5,7 @@ export default function HomeScreen() {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>Mini Task Application</Text>
-      <Text style={styles.subtitle}>CRUD + SQLite + Bottom Tabs</Text>
+      <Text style={styles.subtitle}>Task</Text>
 
       <Link href="/(tabs)/tasks" style={styles.button}>
         <Text style={styles.buttonText}>Open Task List</Text>
